@@ -19,6 +19,7 @@ A massive thank you to the open source community helping make `yasbd` more accur
 | **[@ctdpnh7nhz-alt](https://github.com/ctdpnh7nhz-alt)** | Excluded digit-preceded units from `TITLE_ABBRVS` boundary matcher; added Vietnamese administrative division prefixes to `ViRules.INLINE_ONLY_ABBRVS` |
 | **[@ddelrio1986](https://github.com/ddelrio1986)** | Spelling and grammar fixes in docs |
 | **[@DYNOSuprovo](https://github.com/DYNOSuprovo)** | Swahili address + currency and German/Dutch unit abbreviations fix; Amharic quotative construction improvements; sentence modification example |
+| **[@gon-zalo](https://github.com/gon-zalo)** | Spanish rules profile fixes and abbreviation updates |
 | **[@GreedyC](https://github.com/GreedyC)** | Scientific dotted abbreviation fix |
 | **[@HarshRajSinghania](https://github.com/HarshRajSinghania)** | Russian/Ukrainian `стор.` and `кв.` reference abbreviations |
 | **[@HeaTTap](https://github.com/HeaTTap)** | Line ending normalization in default cleaning pipeline; removed destructive slash normalization from StreamCleaner |
